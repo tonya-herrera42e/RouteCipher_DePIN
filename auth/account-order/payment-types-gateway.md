@@ -1,0 +1,3 @@
+# static
+
+Auto generated file.
